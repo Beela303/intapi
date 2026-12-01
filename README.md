@@ -41,6 +41,24 @@ Test Coverage:
 ![Test Coverage](./screenshots/test_coverage_intapi.jpg)
 Ruff Check:
 ![Ruff Check](./screenshots/ruff_check_intapi.jpg)
+Github Actions:
+![Github Actions:](./screenshots/github_actions_intapi.jpg)
+Github Quality Checks:
+![Github Quality Checks](./screenshots/github_quality_checks_intapi.jpg)
+Intentional Bug introduced:
+![Intentional Bug introduced](./screenshots/failed_pytest_intapi.jpg)
+Github CI Failure:
+![Github CI Failure](./screenshots/github_ci_failure_intapi.jpg)
+Github CI Failure:
+![Github CI Failure](./screenshots/github_ci_failure_2_intapi.jpg)
+CI Bug Fix:
+![CI Bug Fix](./screenshots/ci_bug_fix_intapi.jpg)
+Github Bug Fixed:
+![Github Bug Fixed](./screenshots/github_bug_fixed_intapi.jpg)
+Merge Branch to Main:
+![Merge Branch to Main](./screenshots/github_merge_intapi.jpg)
+Branch Protection:
+![Branch Protection](./screenshots/github_branch_protection_intapi.jpg)
 
 ## Project structure
 
@@ -235,6 +253,10 @@ For both Python 3.11 and 3.12 it:
 5. Enforces the 85% coverage threshold.
 6. Uploads `coverage.xml` as a workflow artifact.
 
+![Github Actions:](./screenshots/github_actions_intapi.jpg)
+
+![Github Quality Checks](./screenshots/github_quality_checks_intapi.jpg)
+
 ## 8. Reviewing a failed pipeline
 
 When a GitHub Actions run fails:
@@ -255,6 +277,20 @@ When a GitHub Actions run fails:
 
 A failing test should not be hidden, nor should the coverage threshold be lowered.
 A test should only be changed when its expected behaviour was incorrect.
+
+![Failed Pytest](./screenshots/failed_pytest_intapi.jpg)
+
+![Github CI Failure](./screenshots/github_ci_failure_intapi.jpg)
+
+![Github CI Failure](./screenshots/github_ci_failure_2_intapi.jpg)
+
+![CI Bug Fix](./screenshots/ci_bug_fix_intapi.jpg)
+
+![Github Bug Fixed](./screenshots/github_bug_fixed_intapi.jpg)
+
+![Merge Branch to Main](./screenshots/github_merge_intapi.jpg)
+
+![Branch Protection](./screenshots/github_branch_protection_intapi.jpg)
 
 ## Design decisions and trade-offs
 
