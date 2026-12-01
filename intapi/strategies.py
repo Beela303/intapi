@@ -11,9 +11,9 @@ class PriorityStrategy:
     """Order tasks by high, medium, then low priority; preserve stable order."""
 
     _rank = {
-        Priority.HIGH: 2,
-        Priority.MEDIUM: 1,
-        Priority.LOW: 0
+        Priority.HIGH: 0, 
+        Priority.MEDIUM: 1, 
+        Priority.LOW: 2
     }
 
     def sort(self, tasks: list[Task]) -> list[Task]:
